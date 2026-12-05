@@ -79,6 +79,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0771-jewels-and-stones](https://github.com/satyammm16/LeetCode/tree/master/0771-jewels-and-stones) |
 | [1528-shuffle-string](https://github.com/satyammm16/LeetCode/tree/master/1528-shuffle-string) |
 | [1662-check-if-two-string-arrays-are-equivalent](https://github.com/satyammm16/LeetCode/tree/master/1662-check-if-two-string-arrays-are-equivalent) |
+| [1768-merge-strings-alternately](https://github.com/satyammm16/LeetCode/tree/master/1768-merge-strings-alternately) |
 | [1816-truncate-sentence](https://github.com/satyammm16/LeetCode/tree/master/1816-truncate-sentence) |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/satyammm16/LeetCode/tree/master/1832-check-if-the-sentence-is-pangram) |
 | [1859-sorting-the-sentence](https://github.com/satyammm16/LeetCode/tree/master/1859-sorting-the-sentence) |
@@ -151,6 +152,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0283-move-zeroes](https://github.com/satyammm16/LeetCode/tree/master/0283-move-zeroes) |
 | [0344-reverse-string](https://github.com/satyammm16/LeetCode/tree/master/0344-reverse-string) |
 | [0905-sort-array-by-parity](https://github.com/satyammm16/LeetCode/tree/master/0905-sort-array-by-parity) |
+| [1768-merge-strings-alternately](https://github.com/satyammm16/LeetCode/tree/master/1768-merge-strings-alternately) |
 | [2540-minimum-common-value](https://github.com/satyammm16/LeetCode/tree/master/2540-minimum-common-value) |
 ## Binary Search
 |  |
