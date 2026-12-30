@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0027-remove-element](https://github.com/satyammm16/LeetCode/tree/master/0027-remove-element) |
 | [0035-search-insert-position](https://github.com/satyammm16/LeetCode/tree/master/0035-search-insert-position) |
 | [0055-jump-game](https://github.com/satyammm16/LeetCode/tree/master/0055-jump-game) |
+| [0066-plus-one](https://github.com/satyammm16/LeetCode/tree/master/0066-plus-one) |
 | [0075-sort-colors](https://github.com/satyammm16/LeetCode/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/satyammm16/LeetCode/tree/master/0088-merge-sorted-array) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/satyammm16/LeetCode/tree/master/0121-best-time-to-buy-and-sell-stock) |
@@ -64,6 +65,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0009-palindrome-number](https://github.com/satyammm16/LeetCode/tree/master/0009-palindrome-number) |
+| [0066-plus-one](https://github.com/satyammm16/LeetCode/tree/master/0066-plus-one) |
 | [0189-rotate-array](https://github.com/satyammm16/LeetCode/tree/master/0189-rotate-array) |
 | [0258-add-digits](https://github.com/satyammm16/LeetCode/tree/master/0258-add-digits) |
 | [0268-missing-number](https://github.com/satyammm16/LeetCode/tree/master/0268-missing-number) |
