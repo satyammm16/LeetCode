@@ -66,6 +66,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0009-palindrome-number](https://github.com/satyammm16/LeetCode/tree/master/0009-palindrome-number) |
 | [0066-plus-one](https://github.com/satyammm16/LeetCode/tree/master/0066-plus-one) |
+| [0069-sqrtx](https://github.com/satyammm16/LeetCode/tree/master/0069-sqrtx) |
 | [0189-rotate-array](https://github.com/satyammm16/LeetCode/tree/master/0189-rotate-array) |
 | [0258-add-digits](https://github.com/satyammm16/LeetCode/tree/master/0258-add-digits) |
 | [0268-missing-number](https://github.com/satyammm16/LeetCode/tree/master/0268-missing-number) |
@@ -197,6 +198,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0035-search-insert-position](https://github.com/satyammm16/LeetCode/tree/master/0035-search-insert-position) |
+| [0069-sqrtx](https://github.com/satyammm16/LeetCode/tree/master/0069-sqrtx) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/satyammm16/LeetCode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0268-missing-number](https://github.com/satyammm16/LeetCode/tree/master/0268-missing-number) |
 | [2529-maximum-count-of-positive-integer-and-negative-integer](https://github.com/satyammm16/LeetCode/tree/master/2529-maximum-count-of-positive-integer-and-negative-integer) |
@@ -264,4 +266,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/satyammm16/LeetCode/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
+## Newton's Method
+|  |
+| ------- |
+| [0069-sqrtx](https://github.com/satyammm16/LeetCode/tree/master/0069-sqrtx) |
 <!---LeetCode Topics End-->
